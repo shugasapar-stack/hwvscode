@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: rgba(24, 24, 24);
+      }
+      .container {
+        background-color: gray;
+      }
+      .top {
+        display: flex;
+        align-items: center;
+        background-color: rgba(24, 24, 24);
+        width: 100%;
+        height: 50px;
+        gap: 20px;
+        justify-content: center;
+        position: relative;
+        border-radius: 10px 0 0 0;
+        position: fixed;
+        border-bottom: 1px solid rgb(98, 94, 94);
+      }
+      .searchbutton {
+        display: flex;
+        background-color: rgba(36, 36, 36);
+        border-radius: 10px;
+        width: 300px;
+        height: 20px;
+        position: relative;
+        border: 3px solid gray;
+        color: white;
+      }
+      .topimg {
+        width: 70px;
+        height: 50px;
+      }
+      .add {
+        width: 120px;
+        height: 40px;
+        display: flex;
+        position: absolute;
+        right: 10px;
+      }
+      .left {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        margin-top: 50px;
+        gap: 10px;
+        background-color: rgba(24, 24, 24);
+        height: 100%;
+        width: 50px;
+        border-right: 1px solid rgb(107, 100, 100, 0.5);
+      }
+      .file,
+      .search {
+        width: 30px;
+        height: 30px;
+        margin-left: 9px;
+      }
+      .source{
+        width: 45px;
+        height: 45px;
+        gap:20px;
+      }
+      .main{
+        display: flex;
+        flex-direction: row;
+      }
+      .explorer{
+        background-color: rgba(24,24,24);
+        height: 100%;
+        width: 300px;
+        position: fixed;
+        left: 50px;
+        margin-top: 0px;
+      }
+      .explorerp{
+        font-size: 10px;
+        margin-left: 20px;
+      }
+
+      .order{
+        display:flex;
+        align-items: center;
+        gap:5px;
+      }
+      .desi{
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        margin-left: 10px;
+        margin-top: -10px;
+      }
+      .images{
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        margin-top: 7px;
+        margin-left:10px ;
+      }
+      .asset1{
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        margin-top: 7px;
+        margin-left: 15px;
+      }
+      .asset2{
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        margin-top: 7px;
+        margin-left: 10px;
+      }
+      .asset3{
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        margin-top: 3px;
+        margin-left: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="top">
+        <img src="assets/1.png" alt="" class="topimg" />
+        <input type="text" placeholder="Search..." class="searchbutton" />
+        <img src="assets/2.png" alt="" class="topimg" />
+        <img src="assets/3.png" alt="" class="add" />
+      </div>
+      <div class="main">
+        <div class="left">
+          <img src="assets/4.png" alt="" class="file" />
+          <img
+            src="assets/5.png"
+            alt=""
+            class="search"
+            style="margin-top: 10px"
+          />
+          <img src="assets/6.png" alt="" class="source" />
+          <img
+            src="assets/7.png"
+            alt=""
+            class="run"
+            style="width: 40px; height: 50px; margin-left: 5px"
+          />
+          <img
+            src="assets/8.png"
+            alt=""class="extensions"
+            style="width: 40px; height: 40px; margin-left: 5px"
+          />
+          <img
+            src="assets/9.png"
+            alt=""
+            class="liveshare"
+            style="width: 45px; height: 45px; margin-left: 5px"
+          />
+          <div class="leftbottom">
+            <img
+              src="assets/3.png"
+              alt=""
+              style="width: 20px; height: 20px; margin-left: 13px"
+            />
+            <img
+              src="assets/11.png"
+              alt=""
+              style="
+                width: 20px;
+                height: 20px;
+                margin-left: 13px;
+                margin-top: 20px;
+              "
+            />
+          </div>
+          <div class="explorer">
+            <p
+              style="color: rgb(222, 219, 219); font-family: sans-serif"
+              class="explorerp"
+            >
+              EXPLORER
+            </p>
+            <div class="order">
+              <img src="assets/12.png" alt="" style="width: 15px; height: 10px" />
+              <h5
+                style="
+                  color: rgb(222, 219, 219);
+                  font-family: sans-serif;
+                  font-size: 11px;
+                "
+              >
+                ORDER-SUMMARY-COMPONENT-MAIN
+              </h5>
+            </div>
+            <div class="desi">
+              <img src="assets/13.png" alt="" style="width: 10px; height: 15px" />
+              <span
+                style="color: white; font-family: sans-serif; font-size: 12px"
+                >design</span
+              >
+            </div>
+            <div class="images">
+              <img src="assets/12.png" alt="" style="width: 15px; height: 10px" />
+              <span
+                style="color: white; font-family: sans-serif; font-size: 12px"
+                >images</span
+              >
+            </div>
+            <div class="asset1">
+              <img src="assets/14.png" alt="" style="width: 15px; height: 15px" />
+              <span
+                style="color: white; font-family: sans-serif; font-size: 13px"
+                >favicon-32*32.png</span
+              >
+            </div>
+            <div class="asset1">
+              <img src="assets/14.png" alt="" style="width: 15px; height: 15px" />
+              <span
+                style="color: white; font-family: sans-serif; font-size: 13px"
+                >account.png</span
+              >
+            </div>
+            <div class="asset1">
+              <img src="assets/14.png" alt="" style="width: 15px; height: 15px" />
+              <span
+                style="color: white; font-family: sans-serif; font-size: 13px"
+                >right.png</span
+              >
+            </div>
+            <div class="asset2">
+              <img src="assets/15.png" alt="" style="width: 20px; height: 20px" />
+              <span
+                style="color: white; font-family: sans-serif; font-size: 13px"
+                >index.html</span
+              >
+            </div>
+            <div class="asset3">
+              <img src="assets/15.png" alt="" style="width: 20px; height: 20px" />
+              <span
+                style="color: white; font-family: sans-serif; font-size: 13px"
+                >index1.html</span
+              >
+            </div>
+          </div>
+        </div>
+        <img
+          src="assets/16.png"
+          alt=""
+          style="
+            width: 1100px;
+            margin-left: 350px;
+            margin-top: 50px;
+            position: fixed;
+          "
+        />
+      </div>
+    </div>
+  </body>
+</html>
